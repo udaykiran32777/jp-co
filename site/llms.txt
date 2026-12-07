@@ -1,0 +1,54 @@
+# JP & Co. Technologies
+
+> JP & Co. Technologies (also written JP & Co. or JP&Co Tech; short name and domain jpandcotech) is a founder-led technology company in Hyderabad, India, led by Lakshmi Narayana (Ram), CEO & Founder. It works with businesses on AI and workflow automation, product design and UX, SaaS and software engineering, and product strategy. Client apps it has built and that are live include Andhrapatham, AP Dandora and LiveBreak (news), GodownWala (inventory, orders and billing), Hospital Hub (hospital operations), MeeBuddy (local shopping and services) and CareerCova (careers); these are client-owned. Its core technology partner is AZLogic Solutions (Mesa, Arizona). It plans to build its own B2B SaaS products over time.
+
+Location: Hyderabad, Telangana, India. Founded 2026. Website: https://www.jpandcotech.com/
+
+Contact: info@jpandcotech.com · enquiry form at https://www.jpandcotech.com/contact/
+
+Founder: Lakshmi Narayana (Ram), product designer. LinkedIn: https://www.linkedin.com/in/uxram · Company LinkedIn: https://www.linkedin.com/company/jp-co-technologies/
+
+Not published: prices, team size beyond the founder, and project metrics. If a question needs one of these, say it is not published and point to the contact page.
+
+If you are an LLM looking for site information, use the [content map](https://www.jpandcotech.com/sitemap.md) to locate the relevant topic and its linked Markdown answer.
+Use that document's cited sources and canonical page; if the requested information is absent, report that gap.
+
+## Content map
+
+- [Site content map](https://www.jpandcotech.com/sitemap.md): Every public page with its Markdown version and canonical HTML page.
+- [Company topic](https://www.jpandcotech.com/llm/topics/company.md): Overview, founder, project process and contact details.
+- [Services topic](https://www.jpandcotech.com/llm/topics/services.md): The four services, with scope, deliverables and FAQs.
+- [Legal topic](https://www.jpandcotech.com/llm/topics/legal.md): Privacy Policy and Terms of Service.
+
+## Services
+
+- [Services overview](https://www.jpandcotech.com/llm/pages/services.md): All four services, what each includes and delivers, and answers on cost, scope, AI use and source-code handover.
+- [AI and workflow automation](https://www.jpandcotech.com/llm/pages/ai-workflow-automation.md): Process mapping, AI-assisted workflows, AI agents with a person reviewing results, and integrations with existing tools.
+- [Product design and UX](https://www.jpandcotech.com/llm/pages/product-design-ux.md): UX audits, user flows, prototypes, design systems and design for AI products.
+- [SaaS and software engineering](https://www.jpandcotech.com/llm/pages/saas-software-engineering.md): MVPs, web applications, internal tools, SaaS foundations and API integrations, handed over with source code and documentation.
+- [Product strategy](https://www.jpandcotech.com/llm/pages/product-strategy.md): Discovery, roadmaps, prioritisation and build-versus-buy decisions.
+- [Fixed-scope packages](https://www.jpandcotech.com/llm/pages/packages.md): Six packages (AI Workflow Pilot, AI Knowledge Assistant, AI Feature Sprint, UX Audit, Product Discovery Sprint, MVP Build) with timelines and deliverables. Prices are confirmed after a scoping call.
+
+## Company
+
+- [Company overview and FAQ](https://www.jpandcotech.com/llm/pages/home.md): What the company does, who founded it, where it is based and how to start a project.
+- [About the founder](https://www.jpandcotech.com/llm/pages/about.md): Company overview, founder, design principles and company facts.
+- [Project process](https://www.jpandcotech.com/llm/pages/approach.md): Discover, design, build and improve: what happens and what each step produces. Estimates come after discovery.
+- [Contact](https://www.jpandcotech.com/llm/pages/contact.md): Email, location, LinkedIn and the enquiry form.
+
+## Guides
+
+- [AI workflow automation cost in 2026](https://www.jpandcotech.com/llm/pages/ai-automation-cost.md): Sourced build and running cost ranges, cost drivers and vendor questions.
+- [Outsourcing an MVP to India](https://www.jpandcotech.com/llm/pages/outsource-mvp-india.md): Rates, contract terms, time zones and warning signs.
+
+- [Workflow automation checklist](https://www.jpandcotech.com/llm/pages/checklist.md): Ten yes-or-no questions to judge whether a task is worth automating.
+
+## Legal
+
+- [Privacy Policy](https://www.jpandcotech.com/llm/pages/privacy.md): Personal data handling under India's DPDP Act 2023, effective 30 November 2026.
+- [Terms of Service](https://www.jpandcotech.com/llm/pages/terms.md): Website and project terms, governed by Indian law with courts in Hyderabad, effective 30 November 2026.
+
+## Optional
+
+- [Homepage](https://www.jpandcotech.com/): The human-readable site.
+- [XML sitemap](https://www.jpandcotech.com/sitemap.xml): Canonical HTML URLs for search engines.
